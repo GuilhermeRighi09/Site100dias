@@ -1,12 +1,19 @@
+
 var swiper = new Swiper(".mySwiper", {
-    effect: "cards", 
-    grabCursor: true,
+    spaceBetween: 30,
+    centeredSlides: true,
+    loop: true, 
+    autoplay: {
+        delay: 2000, 
+        disableOnInteraction: false, 
+    },
     pagination: {
         el: ".swiper-pagination",
+        clickable: true,
     },
-    autoplay: {
-        delay: 3500,
-        disableOnInteraction: false,
+    navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
     },
 });
 
@@ -41,14 +48,13 @@ function createHeart() {
     heart.style.zIndex = '0';
     heart.style.pointerEvents = 'none';
     
-    
     heart.innerHTML = Math.random() > 0.5 ? '💜' : '✨';
     heart.style.left = Math.random() * 100 + 'vw';
     heart.style.top = '-50px';
     heart.style.fontSize = Math.random() * 15 + 10 + 'px';
-    heart.style.opacity = Math.random() * 0.7 + 0.3; 
+    heart.style.opacity = Math.random() * 0.7 + 0.3;
     
-    const duration = Math.random() * 4000 + 3000; 
+    const duration = Math.random() * 4000 + 3000;
     
     heart.animate([
         { transform: 'translateY(0) rotate(0deg)', opacity: 1 },
@@ -62,4 +68,4 @@ function createHeart() {
     document.getElementById('hearts-container').appendChild(heart);
 }
 
-setInterval(createHeart, 500); 
+setInterval(createHeart, 500);
