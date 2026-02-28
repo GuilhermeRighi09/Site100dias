@@ -1,0 +1,189 @@
+:root {
+    /* Paleta Paz e Lilás */
+    --pure-white: #ffffff;
+    --off-white: #faf8fc;
+    --lilac-light: #f3e8ff;
+    --lilac-medium: #d8b4e2;
+    --lilac-dark: #8e44ad;
+    --lilac-deep: #5b2c6f;
+    --text-main: #555555;
+    --text-light: #777777;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--off-white);
+    color: var(--text-main);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Efeito de Luzes de Fundo (Traz a sensação de paz angelical) */
+.ambient-light {
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(80px);
+    z-index: -1;
+    opacity: 0.5;
+}
+.light-1 {
+    width: 400px; height: 400px;
+    background: var(--lilac-light);
+    top: -100px; left: -100px;
+}
+.light-2 {
+    width: 500px; height: 500px;
+    background: #ffffff;
+    bottom: -150px; right: -150px;
+}
+
+.falling-hearts {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    pointer-events: none; z-index: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Estilo Glassmorphism (Vidro Fosco) */
+.glass-panel {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 30px;
+    box-shadow: 0 10px 40px rgba(142, 68, 173, 0.08);
+    padding: 50px 40px;
+    margin-bottom: 60px;
+}
+
+/* Tipografia Elegante */
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--lilac-deep);
+    margin-bottom: 20px;
+}
+h1 { font-size: 3.5rem; line-height: 1.1; margin-top: 15px; }
+h2 { font-size: 2.2rem; }
+
+p {
+    line-height: 1.8;
+    font-size: 1.05rem;
+    color: var(--text-main);
+    margin-bottom: 15px;
+}
+strong { color: var(--lilac-dark); }
+
+/* HEADER ESPECIAL */
+.hero-section {
+    text-align: center;
+    margin-top: 40px;
+    animation: fadeInDown 1.5s ease;
+}
+.badge {
+    background: var(--lilac-light);
+    color: var(--lilac-dark);
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+.subtitle {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2rem;
+    color: var(--lilac-medium);
+    margin-top: 5px;
+}
+
+/* CONTADOR NOVO ESTILO */
+.timer-wrapper {
+    margin-top: 40px;
+    border-top: 1px solid var(--lilac-light);
+    padding-top: 20px;
+}
+.timer-label { font-size: 0.85rem; color: var(--text-light); text-transform: uppercase; letter-spacing: 1px; }
+#timer { font-size: 1.8rem; font-weight: 600; color: var(--lilac-dark); }
+
+.scroll-indicator {
+    margin-top: 30px; font-size: 2rem; animation: beat 2s infinite;
+}
+
+/* SEÇÃO 1: LINHA LATERAL */
+.story-section { margin-bottom: 60px; }
+.content-box.left-border {
+    border-left: 4px solid var(--lilac-medium);
+    padding-left: 30px;
+    background: linear-gradient(90deg, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0) 100%);
+    border-radius: 0 20px 20px 0;
+    padding-top: 20px; padding-bottom: 20px;
+}
+
+/* CARROSSEL POLAROID */
+.gallery-section { padding: 40px 20px; }
+.text-center { text-align: center; }
+.polaroid-frame {
+    background: var(--pure-white);
+    padding: 15px 15px 50px 15px;
+    border-radius: 5px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    transform: rotate(-2deg); /* Dá um charme de foto jogada na mesa */
+    width: 90%;
+    height: 400px;
+}
+.swiper-slide { border-radius: 5px; overflow: hidden; }
+.swiper-slide img { width: 100%; height: 100%; object-fit: cover; }
+
+/* CITAÇÃO EM DESTAQUE */
+.quote-box { text-align: center; }
+.big-quote {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.2rem;
+    color: var(--lilac-dark);
+    line-height: 1.4;
+    margin: 40px 0;
+    padding: 30px;
+    background: var(--lilac-light);
+    border-radius: 20px;
+    position: relative;
+}
+
+/* DECLARAÇÃO FINAL */
+.final-section {
+    text-align: center;
+    border: 2px solid var(--lilac-light);
+    background: var(--pure-white);
+}
+.highlight-text {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--lilac-dark);
+    margin-top: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* FOOTER */
+footer { text-align: center; margin-bottom: 50px; color: var(--text-light); }
+.heart-big { font-size: 2.5rem; display: block; margin: 15px 0; animation: beat 1.5s infinite; }
+
+/* ANIMAÇÕES */
+@keyframes fadeInDown { from { opacity: 0; transform: translateY(-30px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes beat { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+
+@media (max-width: 600px) {
+    h1 { font-size: 2.5rem; }
+    .glass-panel { padding: 30px 20px; }
+    .content-box.left-border { padding-left: 20px; }
+    .polaroid-frame { height: 300px; transform: rotate(0deg); width: 100%; }
+    .big-quote { font-size: 1.8rem; padding: 20px; }
+}
